@@ -29,8 +29,9 @@ Variable | Meaning | Type | Default
 The widget will try to autodetect `battery`, `batteries` and `ac`. If something
 goes wrong, you will have to define them manually. In that case, you only have
 to define one between `battery` and `batteries`. If you have one battery, you
-can either use `args.battery = "BAT*"` or `args.batteries = {"BAT*"}`. Of
-course, if you have multiple batteries, you need to use the latter option.
+can either use `args.battery = "BAT*"` or `args.batteries = {"BAT*"}`, where `BAT*`
+is the identifier of your battery in `pspath`. Of course, if you have multiple
+batteries, you need to use the latter option.
 
 To disable notifications, set `notify` to `"off"`.
 
