@@ -30,8 +30,8 @@ The widget will try to autodetect `battery`, `batteries` and `ac`. If something
 goes wrong, you will have to define them manually. In that case, you only have
 to define one between `battery` and `batteries`. If you have one battery, you
 can either use `args.battery = "BAT*"` or `args.batteries = {"BAT*"}`, where `BAT*`
-is the identifier of your battery in `pspath`. Of course, if you have multiple
-batteries, you need to use the latter option.
+is the identifier of your battery in `pspath` (do not use it as a wildcard).
+Of course, if you have multiple batteries, you need to use the latter option.
 
 To disable notifications, set `notify` to `"off"`.
 
@@ -91,8 +91,6 @@ Variable | Meaning | Type
 --- | --- | ---
 `widget` | The widget | `wibox.widget.textbox`
 `update` | Update `widget` | function
-`batteries` | Available battery identifiers | String array
-`ac` | AC identifier | String
 
 The `update` function can be used to refresh the widget before `timeout` expires.
 
