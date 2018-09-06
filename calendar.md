@@ -61,7 +61,7 @@ Variable | Meaning | Type
 `show` | Show calendar | function
 `hide` | Hide calendar | function
 
-`attach` takes as argument the widget you want to attach the calendar to: `calendar.attach(widget)`.
+`attach` takes as argument the widget you want to attach the calendar to: `lain.widget.calendar.attach(widget)`.
 
 ## Keybindings
 
@@ -69,8 +69,8 @@ You can call the notification with a key binding like this:
 
 ```lua
 awful.key({ altkey }, "c", function ()
-    calendar:show(7)
-end),
+    lain.widget.calendar.show(7)
+end)
 ```
 
 where ``altkey = "Mod1"`` and ``show`` argument is an optional integer, meaning timeout seconds.
@@ -79,8 +79,9 @@ You can also call it defining a notification screen with a third argument like t
 
 ```lua
 awful.key({ altkey }, "c", function ()
-    calendar:show(7, 0, my_scr_number)
-end),
+    -- second arg is month offset, 0 meaning current one
+    lain.widget.calendar.show(7, 0, my_scr_number)
+end)
 ```
 
 ## Notes
