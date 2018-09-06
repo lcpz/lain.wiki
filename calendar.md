@@ -23,21 +23,21 @@ Variable | Meaning | Type | Default
 `icons` | Path to calendar icons | string | [lain/icons/cal/white](https://github.com/lcpz/lain/tree/master)
 `notification_preset` | Notification preset | table | See [default `notification_preset`](https://github.com/lcpz/lain/wiki/calendar#default-notification_preset)
 
+You can set `attach_to` as the array of widgets to which you want to attach the calendar, for instance:
+
+```lua
+lain.widget.calendar {
+    `attach_to = { mywidget1, mywidget2, ...  }`,
+    -- [...]
+}
+```
+
 For every widget in `attach_to`:
 
 - Left click / scroll down: switch to previous month.
 - Right click / scroll up: switch to next month.
 
 You can reset `cal` any way you like (using `-w` to display weeks as well, for instance). If the current day is not highlighted, you can reset `cal` to also include the proper coloring flag. For instance, under Arch Linux it's `/usr/bin/cal --color=always`, while under Ubuntu it's `/usr/bin/cal -h`.
-
-You can set `attach_to` as the array of widgets to which you want to attach the calendar, for instance:
-
-```lua
-lain.widget.calendar({
-    `attach_to = { mywidget1, mywidget2, ...  }`,
-    -- [...]
-})
-```
 
 The notification will show an icon of the current day number, and output from ``cal`` with current day highlighted.
 
