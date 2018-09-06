@@ -10,11 +10,8 @@ This is a simpler but [faster](https://github.com/awesomeWM/awesome/issues/1861)
 alternative to [`awful.widget.calendar_popup](https://awesomewm.org/doc/api/classes/awful.widget.calendar_popup.html).
 
 ```lua
-local calendar = lain.widget.calendar()
+lain.widget.calendar()
 ```
-
-- Left click / scroll down: switch to previous month.
-- Right click / scroll up: switch to next month.
 
 ## Input table
 
@@ -25,6 +22,11 @@ Variable | Meaning | Type | Default
 `followtag` | Display the notification on currently focused screen | boolean | false
 `icons` | Path to calendar icons | string | [lain/icons/cal/white](https://github.com/lcpz/lain/tree/master)
 `notification_preset` | Notification preset | table | See [default `notification_preset`](https://github.com/lcpz/lain/wiki/calendar#default-notification_preset)
+
+For every widget in `attach_to`:
+
+- Left click / scroll down: switch to previous month.
+- Right click / scroll up: switch to next month.
 
 You can reset `cal` any way you like (using `-w` to display weeks as well, for instance). If the current day is not highlighted, you can reset `cal` to also include the proper coloring flag. For instance, under Arch Linux it's `/usr/bin/cal --color=always`, while under Ubuntu it's `/usr/bin/cal -h`.
 
