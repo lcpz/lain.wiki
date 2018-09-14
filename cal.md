@@ -59,19 +59,16 @@ Variable | Meaning | Type
 `show` | Show calendar | function
 `hide` | Hide calendar | function
 
-`attach` takes as argument any widget you want to attach the calendar to: `mycal.attach(widget)`.
+`attach` takes as argument any widget you want to attach the calendar to, while
+`show` takes as optional argument an integer to indicate the seconds to timeout.
 
-## Keybindings
-
-You can call the notification with a key binding like this:
+## Keybinding
 
 ```lua
-awful.key({ altkey }, "c", function ()
-    mycal.show(7)
-end)
+awful.key({ altkey }, "c", function () mycal.show(7) end)
 ```
 
-where ``altkey = "Mod1"`` and ``show`` argument is an optional integer, indicating the seconds to timeout.
+Where `altkey = "Mod1"`.
 
 ## Notes
 
