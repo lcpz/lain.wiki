@@ -7,7 +7,7 @@
 Creates a calendar notification that can be attached to widgets.
 
 This is a simpler but [faster](https://github.com/awesomeWM/awesome/issues/1861)
-alternative to [`awful.widget.calendar_popup`](https://awesomewm.org/doc/api/classes/awful.widget.calendar_popup.html).
+alternative to [`awful.widget.calendar_popup`](https://awesomewm.org/doc/api/classes/awful.widget.calendar_popup.html), which emulates `cal`.
 
 ```lua
 local mycal = lain.widget.cal()
