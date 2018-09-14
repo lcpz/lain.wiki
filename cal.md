@@ -59,7 +59,7 @@ Variable | Meaning | Type
 `show` | Show calendar | function
 `hide` | Hide calendar | function
 
-`attach` takes as argument any widget you want to attach the calendar to: `lain.widget.calendar.attach(widget)`.
+`attach` takes as argument any widget you want to attach the calendar to: `mycal.attach(widget)`.
 
 ## Keybindings
 
