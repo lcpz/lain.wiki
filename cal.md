@@ -74,6 +74,7 @@ Where `altkey = "Mod1"`.
 
 * Naughty notifications require `notification_preset.font` to be **monospaced**, in order to correctly display the output.
 * If you want to [disable notification icon](https://github.com/lcpz/lain/pull/351), set `icons = ""` in the input table.
+* If you want to localise the calendar, put `os.setlocale(os.getenv("LANG"))` in your configuration.
 * If you want to get notifications [only with mouse clicks](https://github.com/lcpz/lain/issues/320) on a given widget, use this code:
   ```lua
   yourwidget:disconnect_signal("mouse::enter", mycal.hover_on)
