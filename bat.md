@@ -1,6 +1,6 @@
 ## Usage
 
-[Read here.](https://github.com/copycat-killer/lain/wiki/Widgets#usage)
+[Read here.](https://github.com/lcpz/lain/wiki/Widgets#usage)
 
 ### Description
 
@@ -85,4 +85,4 @@ The `update` function can be used to refresh the widget before `timeout` expires
     })
 
     ```
-* Alternatively, you can try [this widget instead](https://github.com/copycat-killer/lain/wiki/watch#upower).
+* Alternatively, you can try [this widget instead](https://github.com/lcpz/lain/wiki/watch#upower).

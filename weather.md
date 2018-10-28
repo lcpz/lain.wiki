@@ -1,6 +1,6 @@
 ## Usage
 
-[Read here.](https://github.com/copycat-killer/lain/wiki/Widgets#usage)
+[Read here.](https://github.com/lcpz/lain/wiki/Widgets#usage)
 
 ### Description
 
@@ -23,7 +23,7 @@ Variable | Meaning | Type | Default
 `current_call` | Command to fetch weather status data from the API | string | see `default_current_call`
 `forecast_call` | Command to fetch forecast data from the API | string | see `default_forecast_call`
 `city_id` | API city code | number | not set
-`utc_offset` | UTC time offset | function | see [here](https://github.com/copycat-killer/lain/blob/master/widget/weather.lua#L35-L39)
+`utc_offset` | UTC time offset | function | see [here](https://github.com/lcpz/lain/blob/master/widget/weather.lua#L35-L39)
 `units` | Temperature units system | string | "metric"
 `lang` | API data localization | string | "en"
 `cnt` | Forecast days interval | number | 5
@@ -110,7 +110,7 @@ Variable | Meaning | Type | Default
        return string.format("<b>%s</b>: %s, %d - %d ", day, desc, tmin, tmax)
    end
    ```
-   See [here](https://github.com/copycat-killer/lain/issues/186#issuecomment-203400918) for a complete customization example.
+   See [here](https://github.com/lcpz/lain/issues/186#issuecomment-203400918) for a complete customization example.
 
 - ``followtag``
 
