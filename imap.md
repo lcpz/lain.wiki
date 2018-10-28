@@ -32,10 +32,11 @@ while the optional are:
 
 Variable | Meaning | Type | Default
 --- | --- | --- | ---
-`port` | IMAP port | number | 993
-`timeout` | Refresh timeout seconds | number | 60
+`port` | IMAP port | integer | 993
+`timeout` | Refresh timeout (in seconds) | integer | 60
 `is_plain` | Define whether `password` is a plain password (true) or a command that retrieves it (false) | boolean | false
 `followtag` | Notification behaviour | boolean | false
+`notify` | Show notification popups | string | "on"
 `settings` | User settings | function | empty function
 
 The reason why `is_plain` is false by default is to discourage the habit of storing passwords in plain.
@@ -69,14 +70,14 @@ When `is_plain == false` (default), `password` can be either a string, a table o
 
 ```lua
 mail_notification _preset = {
-    icon = lain/icons/mail.png,
+    icon = "lain/icons/mail.png",
     position = "top_left"
 }
 ```
 
 Note that `mailcount` is 0 either if there are no new mails or credentials are invalid, so make sure you get the right settings.
 
-In multiple screen setups, the default behaviour is to show a visual notification pop-up window on the first screen. By setting `followtag` to `true` it will be shown on the currently focused tag screen.
+With multiple screens, the default behaviour is to show a visual notification pop-up window on the first screen. By setting `followtag` to `true` it will be shown on the currently focused tag screen.
 
 You can have multiple instances of this widget at the same time.
 
