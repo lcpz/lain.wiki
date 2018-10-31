@@ -2,6 +2,10 @@
 
 [Read here.](https://github.com/lcpz/lain/wiki/Widgets#usage)
 
+## Requirements
+
+It's recommend to use with [light](https://github.com/haikarainen/light) created by @haikarainen.
+
 ### Description
 
 Shows current backlight value; provides tooltips and notifications.
