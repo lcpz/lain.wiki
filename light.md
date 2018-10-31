@@ -16,7 +16,7 @@ Variable | Meaning | Type | Default
 --- | --- | --- | ---
 `timeout` | Refresh timeout (in seconds) | integer | 5
 `settings` | User settings | function | empty function
-`cmd` | ALSA mixer command | string | "light"
+`cmd` | backlight command | string | `light`
 `colors` | Bar colors | table | see [Default colors](https://github.com/lcpz/lain/wiki/alsabar#default-colors)
 `notification_preset` | Notification preset | table | See [default `notification_preset`](https://github.com/lcpz/lain/wiki/alsabar#default-notification_preset)
 `followtag` | Display the notification on currently focused screen | boolean | false
