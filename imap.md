@@ -108,7 +108,7 @@ Variable | Meaning | Type
 `widget` | The widget | `wibox.widget.textbox`
 `update` | Update `widget` | function
 `timer` | The widget timer | [`gears.timer`](https://awesomewm.org/doc/api/classes/gears.timer.html)
-`pwdtimer` | Password retrieval timer (available only if `password' is a function)| [`gears.timer`](https://awesomewm.org/doc/api/classes/gears.timer.html)
+`pwdtimer` | Password retrieval timer (available only if `password` is a function)| [`gears.timer`](https://awesomewm.org/doc/api/classes/gears.timer.html)
 
 The `update` function can be used to refresh the widget before `timeout` expires.
 
