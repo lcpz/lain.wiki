@@ -97,7 +97,7 @@ myimapcheck = lain.widget.imap {
 }
 ```
 
-Where `retrieved_password` is the password retrieved from the keyring, and `try_again` supports [DBus Secret Service](https://specifications.freedesktop.org/secret-service).
+Where `retrieved_password` is the password retrieved from the manager, and `try_again` supports [DBus Secret Service](https://specifications.freedesktop.org/secret-service).
 
 The process flow is that the first `password()` call spawns the unlock prompt, then the second call retrieves the password. [Here](https://gist.github.com/lcpz/1854fc4320f4701957cd5309c8eed4a6) is an example of `password` function.
 
