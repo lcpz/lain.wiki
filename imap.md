@@ -42,9 +42,9 @@ Variable | Meaning | Type | Default
 
 `settings` can use `imap_now` table, which contains the following non negative integers:
 
-- ["MESSAGES"]
-- ["RECENT"]
-- ["UNSEEN"]
+- `["MESSAGES"]`
+- `["RECENT"]`
+- `["UNSEEN"]`
 
 example of fetch: `total = imap_now["MESSAGES"]`. For backwards compatibility, `settings` can also use `mailcount`, a pointer to `imap_now["UNSEEN"]`.
 
