@@ -34,7 +34,7 @@ Variable | Meaning | Type | Default
 --- | --- | --- | ---
 `port` | IMAP port | integer | 993
 `timeout` | Refresh timeout (in seconds) | integer | 60
-`pwdtimeout` | Timeout for password retrieval function (see [here](https://github.com/lcpz/lain/wiki/imap#password-security)
+`pwdtimeout` | Timeout for password retrieval function (see [here](https://github.com/lcpz/lain/wiki/imap#password-security)) | integer | 10
 `is_plain` | Define whether `password` is a plain password (true) or a command that retrieves it (false) | boolean | false
 `followtag` | Notification behaviour | boolean | false
 `notify` | Show notification popups | string | "on"
