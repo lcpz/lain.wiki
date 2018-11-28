@@ -91,8 +91,4 @@ volume.bar:buttons(awful.util.table.join(
 
 ## Keybindings
 
-<<<<<<< HEAD
-Read [here](https://github.com/lcpz/lain/wiki/pulseaudio#keybindings). If you want notifications, use `volume.notify()` instead of `volume.update()`.
-=======
 Same as [here](https://github.com/lcpz/lain/wiki/pulse#keybindings). If you want notifications, use `volume.notify()` instead of `volume.update()`.
->>>>>>> 1acb69eb3cf431b9102978c6117144980e8a2939
