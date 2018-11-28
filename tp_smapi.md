@@ -12,7 +12,7 @@ The argument `apipath` is an optional string which defines the API path. Its def
 
 ## tp_smapi.get(batid, feature)
 
-Gets the `feature` of battery `batid`. Returns a string. The complete list of available features is available at [this page](https://www.thinkwiki.org/wiki/Tp_smapi#Battery_status_features).
+Gets the `feature` of battery `batid`. Returns a string. The list of available features is available at [this page](https://www.thinkwiki.org/wiki/Tp_smapi#Battery_status_features).
 
 ## tp_smapi.installed(batid)
 
