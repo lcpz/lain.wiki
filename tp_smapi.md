@@ -24,15 +24,15 @@ Gets the status of battery `batid`. Returns a string ("charging", "discharging",
 
 ## tp_smapi.percentage(batid)
 
-Gets percentage of battery `batid`. Returns a numeric string.
+Gets the percentage of battery `batid`. Returns a numeric string.
 
 ## tp_smapi.time(batid)
 
-Gets the time of battery `batid`. Depending on the current status, it can be either running or charging time. Returns a string of the format `HH:mm`.
+Gets the time of battery `batid`. Depending on the current status, it can be either running or charging time. Returns a string of the format `HH:MM`.
 
 ## tp_smapi.hide()
 
-Hides any `tp_smapi` naughty notification.
+Removes any notification spawned by `tp_smapi.show`.
 
 ## tp_smapi.show(batid, seconds, scr)
 
@@ -51,7 +51,7 @@ local tpbat = tp_smapi.create_widget()
 
 Variable | Meaning | Type | Default
 --- | --- | --- | ---
-`widget` | The widget type to use | [`wibox.widget`](https://awesomewm.org/doc/api/classes/wibox.widget.html) | [textbox](https://awesomewm.org/doc/api/classes/wibox.widget.textbox.html)
+`widget` | The widget type to use | [`wibox.widget`](https://awesomewm.org/doc/api/classes/wibox.widget.html) | [`wibox.widget.textbox`](https://awesomewm.org/doc/api/classes/wibox.widget.textbox.html)
 `timeout` | Refresh timeout (in seconds) | integer | 30
 `pspath` | Power supply directory path | string | "/sys/class/power_supply/"
 `battery` | Single battery id | string | autodetected
