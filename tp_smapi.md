@@ -8,6 +8,22 @@ local tp_smapi = lain.widget.contrib.tp_smapi(apipath)
 
 The argument `apipath` is an optional string which defines the API path. Its default value is `"/sys/devices/platform/tp_smapi"`.
 
+# Usage example
+
+```lua
+local tp_smapi = lain.widget.contrib.tp_smapi('/sys/devices/platform/smapi')
+local bat = tp_smapi.create_widget({
+  battery = "BAT0",
+  settings = function()
+    widget:set_markup(tpbat_now.n_perc[1] .. "%")
+  end
+})
+
+bat.widget:connect_signal('mouse::enter', function () tp_smapi.show('BAT0') end)
+bat.widget:connect_signal('mouse::leave', function () tp_smapi.hide() end)
+```
+
+
 # Functions
 
 ## tp_smapi.get(batid, feature)
