@@ -6,7 +6,7 @@
 local tp_smapi = lain.widget.contrib.tp_smapi(apipath)
 ```
 
-The argument `apipath` is an optional string which defines the API path. Its default value is `"/sys/devices/platform/tp_smapi"`.
+The argument `apipath` is an optional string which defines the API path. Its default value is `"/sys/devices/platform/smapi"`.
 
 # Functions
 
