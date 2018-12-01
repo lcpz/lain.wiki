@@ -147,10 +147,11 @@ awful.key({ altkey }, "0",
 
 ### Cover not showing in notifications
 
-If the cover file is existent but not showed in notifications, [try](https://github.com/lcpz/lain/issues/393) setting `music_dir` to a symlink of your music folder, rather than to a physical path.
-This can be easily done through
-`ln -s /the/real_path_to_your_music/ /home/username/Music`
-However, this only applies if the music is stored outside your user-specific folder, such as in an external partition as an example.
+If the cover file is existent but not showed in notifications, [try](https://github.com/lcpz/lain/issues/393) setting `music_dir` to a symlink of your music folder, rather than to a physical path. This can be easily done through
+```shell
+ln -s /the/real_path_to_your_music/ /home/username/Music
+```
+However, this only applies if the music is stored outside your user-specific folder, for instance in an external partition.
 
 ### Always use `set_markup`
 
