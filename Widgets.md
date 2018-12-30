@@ -52,4 +52,4 @@ If you want to see some applications, check [awesome-copycats](https://github.co
 - [moc](https://github.com/lcpz/lain/wiki/moc)
 - [redshift](https://github.com/lcpz/lain/wiki/redshift)
 - [task](https://github.com/lcpz/lain/wiki/task)
-- [tpbat](https://github.com/lcpz/lain/wiki/tpbat)
+- [tp_smapi](https://github.com/lcpz/lain/wiki/tp_smapi)

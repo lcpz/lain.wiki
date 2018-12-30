@@ -21,7 +21,7 @@ Variable | Meaning | Type | Default
 `week_start` | First day of the week | integer | 2 (Monday)
 `three` | Display three months spanning the date | boolean | false
 `followtag` | Display the notification on currently focused screen | boolean | false
-`icons` | Path to calendar icons | string | [lain/icons/cal/white](https://github.com/lcpz/lain/tree/master)
+`icons` | Path to calendar icons | string | [icons/cal/white/](https://github.com/lcpz/lain/tree/master/icons/cal/white)
 `notification_preset` | Notification preset | table | See [default `notification_preset`](https://github.com/lcpz/lain/wiki/calendar#default-notification_preset)
 
 Set `attach_to` as the list of widgets to which you want to attach the calendar, like this:
@@ -74,7 +74,7 @@ Where `altkey = "Mod1"`.
 
 * Naughty notifications require `notification_preset.font` to be **monospaced**, in order to correctly display the output.
 * If you want to [disable notification icon](https://github.com/lcpz/lain/pull/351), set `icons = ""` in the input table.
-* If you want to localise the calendar, put `os.setlocale(os.getenv("LANG"))` in your configuration.
+* If you want to localise the calendar, put `os.setlocale(os.getenv("LANG"))` in your `rc.lua`.
 * If you want to get notifications [only with mouse clicks](https://github.com/lcpz/lain/issues/320) on a given widget, use this code:
   ```lua
   yourwidget:disconnect_signal("mouse::enter", mycal.hover_on)

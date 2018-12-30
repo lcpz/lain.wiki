@@ -68,7 +68,7 @@ ip link show
 
 ```lua
 local mynetdown = wibox.widget.textbox()
-local mynetup = lain.widgets.net {
+local mynetup = lain.widget.net {
     settings = function()
         widget:set_markup(net_now.sent)
         netdowninfo:set_markup(net_now.received)
