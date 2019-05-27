@@ -14,7 +14,7 @@ local mytemp = lain.widget.temp()
 
 Variable | Meaning | Type | Default
 --- | --- | --- | ---
-`timeout` | Refresh timeout (in seconds) | integer | 2
+`timeout` | Refresh timeout (in seconds) | integer | 30
 `settings` | User settings | function | empty function
 
 `settings` can use the string `coretemp_now`, which contains the current core temperature, and the table `temp_now`, which contains an entry for each `/sys/class/thermal/thermal_zone*` directory.
