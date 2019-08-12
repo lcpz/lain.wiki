@@ -33,6 +33,8 @@ Variable | Meaning | Type | Default
 
 In case mute toggling can't be mapped to master channel (this happens, for instance, when you are using an HDMI output), define `togglechannel` as your S/PDIF device. Read [`alsa`](https://github.com/lcpz/lain/wiki/alsa#toggle-channel) page to know how.
 
+To set the maximum number of ticks to display in the notification, define `max_ticks` (integer) in `notification_preset`.
+
 `settings` can use the following variables:
 
 Variable | Meaning | Type | Values
@@ -57,7 +59,6 @@ notification_preset = {
     font = "Monospace 10"
 }
 ```
-
 
 ## Output table
 
