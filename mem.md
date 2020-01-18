@@ -25,6 +25,8 @@ Variable | Meaning | Type
 `mem_now.swapused` | Swap memory used (MiB) | string
 `mem_now.perc` | Memory percentage | int
 
+(See line 23-39 of [this file](https://github.com/lcpz/lain/blob/master/widget/mem.lua) for more potential variables.)
+
 ## Output table
 
 Variable | Meaning | Type
