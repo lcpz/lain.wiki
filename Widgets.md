@@ -27,7 +27,7 @@ local cpu = lain.widget.cpu {
 -- to access the widget: cpu.widget
 ```
 
-If you want to see some applications, check [awesome-copycats](https://github.com/lcpz/awesome-copycats).
+Given the asynchronous nature of these widgets, be sure to use a [defensive programming](https://github.com/lcpz/lain/issues/451#issuecomment-615450523) style when you write your configuration. You can find various examples of this in [awesome-copycats](https://github.com/lcpz/awesome-copycats).
 
 # Index
 
