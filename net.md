@@ -37,7 +37,7 @@ If `notify = "off"` is set, the widget won't display a notification when there's
 - `net_now.carrier` ("0", "1");
 - `net_now.state` ("up", "down");
 - `net_now.sent` and `net_now.received` (numbers) will be the sum across all specified interfaces;
-- `net_now.devices["interface"]` contains the same attributes as the old API for each interface. See the "Multiple devices" section below.
+- `net_now.devices["interface"]` contains the same attributes for each detected interface.
 
 If `wifi_state = "on"` is set, `settings` can use the following extra strings attached to `net_now.devices["wireless interface"]`:
 - `wifi` (true, false) indicates if the interface is connected to a network;
