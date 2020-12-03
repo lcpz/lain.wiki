@@ -47,7 +47,7 @@ Given the asynchronous nature of these widgets, be sure to use a [defensive prog
 - [temp](https://github.com/lcpz/lain/wiki/temp)
 - [weather](https://github.com/lcpz/lain/wiki/weather)
 
-## Users contributed
+## User contributions
 
 - [moc](https://github.com/lcpz/lain/wiki/moc)
 - [redshift](https://github.com/lcpz/lain/wiki/redshift)
