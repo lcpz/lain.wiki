@@ -20,15 +20,12 @@ Variable | Meaning | Type | Default
 --- | --- | --- | ---
 `APPID` | API key | String | `nil`
 `timeout` | Refresh timeout seconds for current weather status | number | 900 (15 min)
-`timeout_forecast` | Refresh timeout seconds for forecast notification | number | 86400 (24 hrs)
 `current_call` | Command to fetch weather status data from the API | string | see `default_current_call`
 `forecast_call` | Command to fetch forecast data from the API | string | see `default_forecast_call`
 `city_id` | API city code | number | not set
-`utc_offset` | UTC time offset | function | see [here](https://github.com/lcpz/lain/blob/master/widget/weather.lua#L35-L39)
 `units` | Temperature units system | string | "metric"
 `lang` | API data localization | string | "en"
 `cnt` | Forecast days interval | integer | 5
-`date_cmd` | Forecast notification format style | string | "date -u -d @%d +'%%a %%d'"
 `icons_path` | Icons path | string | `lain/icons/openweathermap`
 `notification_preset` | Preset for notifications | table | empty table
 `notification_text_fun` | Function to format forecast notifications | function | see `notification_text_fun` below
@@ -73,14 +70,6 @@ Variable | Meaning | Type | Default
 
     See *Multilingual Support* section [here](http://openweathermap.org/current).
 
-- ``date_cmd``
-
-    OpenWeatherMap time is in UNIX format, so this variable uses `date` to determine how each line in the forecast notification is formatted. Default looks like this:
-
-        day #daynumber: forecast, temp_min - temp_max
-
-    see `man date` for your customizations.
-
 - ``icons_path``
 
     You can set your own icons path if you don't wish to use `lain/icons/openweathermap`. Just be sure that your icons are PNGs and named exactly like [OpenWeatherMap ones](http://openweathermap.org/weather-conditions).
@@ -92,12 +81,11 @@ Variable | Meaning | Type | Default
 - ``notification_text_fun``
    ```lua
    function (wn)
-       local day = string.gsub(read_pipe(string.format(date_cmd, wn["dt"])), "\n", "")
-       local tmin = math.floor(wn["main"]["temp_min"])
-       local tmax = math.floor(wn["main"]["temp_max"])
+       local day = os.date("%a %d", wn["dt"])
+       local temp = math.floor(wn["main"]["temp"])
        local desc = wn["weather"][1]["description"]
 
-       return string.format("<b>%s</b>: %s, %d - %d ", day, desc, tmin, tmax)
+       return string.format("<b>%s</b>: %s, %d ", day, desc, temp)
    end
    ```
 
