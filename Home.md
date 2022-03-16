@@ -25,7 +25,11 @@ Installation
 git clone https://github.com/lcpz/lain.git ~/.config/awesome/lain
 ```
 
-Also available via [LuaRocks](https://luarocks.org/modules/aajjbb/lain).
+Also available via [LuaRocks](https://luarocks.org/modules/lcpz/lain):
+
+```shell
+doas luarocks install lcpz/lain
+```
 
 Usage
 --------
