@@ -94,10 +94,10 @@ List of functions:
      |`-- arrow_right()    Draw a right arrow.
       `-- arrow_left()     Draw a left arrow.
 
-markup
+Markup
 ------
 
-Mades markup easier.
+Easier markup.
 
 ```lua
 local markup = lain.util.markup
