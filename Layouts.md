@@ -2,8 +2,8 @@
     lain/layout
     .
     |-- termfair
-    |-- termfair.center
     |-- termfair.stable
+    |-- termfair.center
     |-- cascade
     |-- cascade.tile
     |-- centerwork
@@ -59,6 +59,27 @@ lain.layout.termfair.nmaster = 3
 lain.layout.termfair.ncol    = 1
 ```
 
+`termfair.stable`
+-----------------
+Similar to `termfair`, but new rows are created below existing rows.
+
+            (1)                (2)                (3)
+       +---+---+---+      +---+---+---+      +---+---+---+
+       |   |   |   |      |   |   |   |      |   |   |   |
+       | 1 |   |   |  ->  | 1 | 2 |   |  ->  | 1 | 2 | 3 |  ->
+       |   |   |   |      |   |   |   |      |   |   |   |
+       +---+---+---+      +---+---+---+      +---+---+---+
+
+            (4)                (5)                (6)
+       +---+---+---+      +---+---+---+      +---+---+---+
+       | 1 | 2 | 3 |      | 1 | 2 | 3 |      | 1 | 2 | 3 |
+       +---+---+---+  ->  +---+---+---+  ->  +---+---+---+
+       | 4 |   |   |      | 4 | 5 |   |      | 4 | 5 | 6 |
+       +---+---+---+      +---+---+---+      +---+---+---+
+
+Like `termfair`, default number of columns and rows are respectively taken from `nmaster`
+and `ncol` values in `awful.tag`, but you can set your own using the setting noted above for `termfair`.
+
 `termfair.center`
 ----------
 
@@ -77,27 +98,6 @@ Similar to `termfair`, but with fixed number of vertical columns. Cols are cente
        + 1 + 2 +---+  ->  + 1 +---+---+
        |   |   | 4 |      |   | 3 | 5 |
        +---+---+---+      +---+---+---+
-
-Like `termfair`, default number of columns and rows are respectively taken from `nmaster`
-and `ncol` values in `awful.tag`, but you can set your own using the setting noted above for `termfair`.
-
-`termfair.stable`
-----------
-Similar to `termfair`, but new rows are created below existing rows.
-
-            (1)                (2)                (3)
-       +---+---+---+      +---+---+---+      +---+---+---+
-       |   |   |   |      |   |   |   |      |   |   |   |
-       | 1 |   |   |  ->  | 1 | 2 |   |  ->  | 1 | 2 | 3 |  ->
-       |   |   |   |      |   |   |   |      |   |   |   |
-       +---+---+---+      +---+---+---+      +---+---+---+
-
-            (4)                (5)                (6)
-       +---+---+---+      +---+---+---+      +---+---+---+
-       | 1 | 2 | 3 |      | 1 | 2 | 3 |      | 1 | 2 | 3 |
-       +---+---+---+  ->  +---+---+---+  ->  +---+---+---+
-       | 4 |   |   |      | 4 | 5 |   |      | 4 | 5 | 6 |
-       +---+---+---+      +---+---+---+      +---+---+---+
 
 Like `termfair`, default number of columns and rows are respectively taken from `nmaster`
 and `ncol` values in `awful.tag`, but you can set your own using the setting noted above for `termfair`.
