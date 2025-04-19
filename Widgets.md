@@ -53,3 +53,4 @@ Given the asynchronous nature of these widgets, be sure to use a [defensive prog
 - [redshift](https://github.com/lcpz/lain/wiki/redshift)
 - [task](https://github.com/lcpz/lain/wiki/task)
 - [tp_smapi](https://github.com/lcpz/lain/wiki/tp_smapi)
+- [btinfo](https://github.com/lcpz/lain/wiki/btinfo)
