@@ -14,7 +14,7 @@ Other than the `settings` callback, the widget takes two optional arguments:
 * `device_mac`,  the MAC address of the device to probe. If blank, probes the default device.
 * `timeout`, how often to probe. If blank, probes every 30 seconds.
 
-```
+```lua
 local btinfo = lain.widget.contrib.btinfo({
       device = "11:22:33:44:55:66", timeout = 30,
       settings = function(bt_now)
