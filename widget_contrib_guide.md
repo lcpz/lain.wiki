@@ -88,6 +88,7 @@ To explicitly tell it where to look for your newly built lain library,
 add the following to the top of your `awesome/rc.lua`
 
 ```lua
+-- we assume that your Lua is version 5.4
 package.path = package.path .. ';/home/<your-account>/.luarocks/share/lua/5.4/?/init.lua'
 local lain = require("lain")
 ```
@@ -114,11 +115,11 @@ corresponding entry in the rockspec.
 #### Example
 
 - If I make a new widget file `widget/contrib/klingon.lua`
-- Then I need to add the following entry to build modules section in `lain-scm-1.rockspec
+- Then I need to add the following entry to build modules section in `lain-scm-1.rockspec`
 
   ```lua     
   build = {
-      type = "builtin",
+     type = "builtin",
      modules = {
         ...
         ...
@@ -133,7 +134,7 @@ corresponding entry in the rockspec.
 
 ### Testing the widget
 
-AwesomeWM reads from the installed Luarocks directory, not from the
+AwesomeWM reads from the installed Luarocks directory that we set in the above `package.path`, not from the
 source dev directory itself, so for every code change you need to run
 
 ```bash
