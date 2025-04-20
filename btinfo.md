@@ -44,7 +44,9 @@ local btinfo = lain.widget.contrib.btinfo({
          end
 
          -- and now we put it all together.
-         widget:set_markup(markup.fontfg(theme.font, fg_color, info_text .. device_glyph .. " " .. tostring(bt_now.percentage) .. "%"))
+         widget:set_markup(markup.fontfg(theme.font, fg_color,
+                                         info_text .. device_glyph ..
+                                         " " .. tostring(bt_now.percentage) .. "%"))
       end
 })
 ```
