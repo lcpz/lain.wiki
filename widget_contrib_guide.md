@@ -154,7 +154,7 @@ and then reload your AwesomeWM config.
 ### Make a Pull Request
 
 Once you've committed your code to git and pushed to your fork, you
-need to make PR against <https://github.comlcpz/lain>, with a
+need to make PR against <https://github.com/lcpz/lain>, with a
 description of what your widget does.
 
 
